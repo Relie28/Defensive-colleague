@@ -1,0 +1,42 @@
+[
+  {
+    "id": "report",
+    "label": "Reported a concern to AP",
+    "content": {
+      "lead": "Great service and awareness protect our store",
+      "line": "This month we recognize {name}, whose quick call to Asset Protection led to ...add result here.",
+      "ach": "{name} stayed observant, noticed [what stood out], and alerted Asset Protection right away by dialing 7911.\n\nThat awareness, all while maintaining great customer service, led to **...add result here.**",
+      "why": "An early call gives AP time to respond while a situation is still unfolding. That is how we prevent losses, reduce shrink, and keep colleagues and customers safe.\n\nThe same attention that makes customers feel welcome also protects our store."
+    }
+  },
+  {
+    "id": "stock",
+    "label": "Organized a stockroom",
+    "content": {
+      "lead": "An organized stockroom protects our store",
+      "line": "This month we recognize {name}, who organized [which stockroom] and made it work better for the whole team.",
+      "ach": "{name} took on [which stockroom] and [what was done].\n\nBecause of that work, **[what improved].**",
+      "why": "When every item has a place, missing merchandise is easier to spot and customers get what they need faster.\n\nClear floors and tidy shelves also make the stockroom safer for everyone who uses it."
+    }
+  },
+  {
+    "id": "safety",
+    "label": "Made the store safer",
+    "content": {
+      "lead": "Speaking up keeps everyone safe",
+      "line": "This month we recognize {name}, who noticed [the hazard] and took action right away.",
+      "ach": "{name} noticed [the hazard] and [the action taken].\n\nBecause of that quick action, **...add result here.**",
+      "why": "A hazard handled early is an injury prevented. Speaking up protects colleagues and customers, and it costs nothing but a moment."
+    }
+  },
+  {
+    "id": "other",
+    "label": "Something else",
+    "content": {
+      "lead": "Going above and beyond protects our store",
+      "line": "This month we recognize {name}, who [what was done].",
+      "ach": "{name} [what was done and how].\n\nThe result: **[what improved].**",
+      "why": "[How this helped reduce shrink, improve safety, or support the team.]"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px
+    max(16px, env(safe-area-inset-left, 0px));
+  background: var(--ink);
+  color: #fff;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#state {
+  margin-right: auto;
+  color: #d5d5d5;
+  font-size: 14px;
+}
+
+.app-header button {
+  border-color: #8a8a8a;
+  background: transparent;
+  color: #fff;
+}
+
+.app-header button:hover {
+  background: #333;
+}
+
+.app-header button.go {
+  border-color: var(--red);
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Create and download a colleague recognition newsletter."
+    >
+    <title>Asset Protection newsletter</title>
+    <link rel="stylesheet" href="./src/styles/main.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Colleague newsletter maker</h1>
+      <span id="state" role="status"></span>
+      <button id="new" type="button">New issue</button>
+      <button id="open" type="button">Saved issues</button>
+      <button id="save" type="button">Save</button>
+      <button id="pdf" class="go wide" type="button">Download PDF</button>
+    </header>
+
+    <main class="workspace">
+      <form id="form" autocomplete="off" aria-label="Newsletter content"></form>
+      <section id="stage" aria-label="Preview">
+        <p id="fit" role="status">Loading the preview</p>
+        <div id="page"></div>
+      </section>
+    </main>
+
+    <nav id="tabs" aria-label="View">
+      <button id="t-form" type="button">Edit</button>
+      <button id="t-page" type="button">Preview</button>
+      <button id="pdf2" class="go" type="button">Get PDF</button>
+    </nav>
+
+    <dialog id="d-new" aria-labelledby="h-new">
+      <h2 id="h-new">Start a new issue</h2>
+      <form id="f-new" method="dialog">
+        <div>
+          <label for="n-name">Colleague’s name</label>
+          <input id="n-name" type="text">
+        </div>
+        <div>
+          <label for="n-month">Issue date</label>
+          <input id="n-month" type="text">
+        </div>
+        <fieldset>
+          <legend>What are you recognizing?</legend>
+          <div id="kinds" class="stacked kind-list"></div>
+        </fieldset>
+        <p class="hint">
+          You’ll get starter text for that story. The steps, 7911 callout and
+          other standing sections stay as they are now.
+        </p>
+        <div class="actions">
+          <button type="button" data-close>Cancel</button>
+          <button class="go" type="submit">Start issue</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="d-open" aria-labelledby="h-open">
+      <h2 id="h-open">Saved issues</h2>
+      <p id="listmsg" class="hint"></p>
+      <ul id="list"></ul>
+      <div class="actions open-dialog-actions">
+        <button type="button" data-close>Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="d-check" aria-labelledby="h-check">
+      <h2 id="h-check">Before you make the PDF</h2>
+      <div class="stacked">
+        <p id="checkmsg" class="check-message"></p>
+        <div class="actions" id="checkacts"></div>
+      </div>
+    </dialog>
+
+    <div id="toast" role="status" hidden>
+      <span></span>
+      <button type="button"></button>
+    </div>
+
+    <!-- jsPDF is kept separate so the app modules stay focused on app code. -->
+    <script src="./vendor/jspdf.umd.min.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

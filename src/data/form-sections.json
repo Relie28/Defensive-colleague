@@ -1,0 +1,81 @@
+[
+  {
+    "title": "This month’s colleague",
+    "open": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Name",
+        "type": "text",
+        "hint": "Will populate wherever you add \"{name}\". Add pronouns directly in the story if you want to include them."
+      },
+      {
+        "key": "month",
+        "label": "Issue date",
+        "type": "text"
+      },
+      {
+        "key": "photo",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "title": "The story",
+    "open": true,
+    "fields": [
+      { "key": "lead", "label": "Banner headline", "type": "textarea" },
+      { "key": "line", "label": "Banner sentence", "type": "textarea" },
+      { "key": "achH", "label": "First heading", "type": "text" },
+      {
+        "key": "ach",
+        "label": "What happened",
+        "type": "bold-textarea",
+        "hint": "Leave an empty line to start a new paragraph. To bold words, select them and press Bold. The ** marks won’t print."
+      },
+      { "key": "whyH", "label": "Second heading", "type": "text" },
+      { "key": "why", "label": "Why it mattered", "type": "bold-textarea" },
+      { "key": "footL", "label": "Thank-you line", "type": "text" },
+      { "key": "footR", "label": "Signed by", "type": "text" }
+    ]
+  },
+  {
+    "title": "How you can help",
+    "fields": [
+      { "key": "helpH", "label": "Heading", "type": "text" },
+      { "key": "s1h", "label": "Step 1", "type": "text" },
+      { "key": "s1", "label": "Step 1 detail", "type": "textarea" },
+      { "key": "s2h", "label": "Step 2", "type": "text" },
+      { "key": "s2", "label": "Step 2 detail", "type": "textarea" },
+      { "key": "s3h", "label": "Step 3", "type": "text" },
+      { "key": "s3", "label": "Step 3 detail", "type": "textarea" }
+    ]
+  },
+  {
+    "title": "7911 callout",
+    "fields": [
+      { "key": "num", "label": "Number", "type": "text" },
+      { "key": "callH", "label": "Headline", "type": "text" },
+      { "key": "call", "label": "How to report", "type": "textarea" }
+    ]
+  },
+  {
+    "title": "Ways to be recognized",
+    "fields": [
+      { "key": "nextH", "label": "Heading", "type": "text" },
+      { "key": "n1h", "label": "First", "type": "text" },
+      { "key": "n1", "label": "First detail", "type": "textarea" },
+      { "key": "n2h", "label": "Second", "type": "text" },
+      { "key": "n2", "label": "Second detail", "type": "textarea" },
+      { "key": "n3h", "label": "Third", "type": "text" },
+      { "key": "n3", "label": "Third detail", "type": "textarea" }
+    ]
+  },
+  {
+    "title": "Top of the page",
+    "fields": [
+      { "key": "head", "label": "Newsletter name", "type": "text" },
+      { "key": "title", "label": "Title", "type": "text" }
+    ]
+  }
+]
